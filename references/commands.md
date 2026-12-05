@@ -1,22 +1,18 @@
 # Command Specifications
 
-Match natural phrasing by meaning. Use the scope and depth requested in the full sentence. The examples below show common cases.
+Use the requested scope first. A request for a full deep read takes precedence over an emphasis on methods. A specific topic stays focused, even if the user asks for detail. When scope remains ambiguous and the method is the topic, explain the method first and ask once whether to expand into a full deep read.
 
 | User says | Response |
 |---|---|
-| 速读这篇论文 / 帮我简单介绍一下这篇论文 | Use `quick-reading.md` for a short overview. |
-| 这篇论文值得精读吗？ | Use `quick-reading.md` for a short assessment. |
-| 我想要详细了解这篇论文，你给我讲一下 | Use `deep-reading.md` for a full explanation. |
-| 精读这篇论文，请你讲清方法 | Use `deep-reading.md` and give the method particular attention. |
-| 请你给我讲清楚这篇论文的方法 | Explain the method's purpose, inputs, steps, outputs, equations, and role in the paper. Add a diagram when helpful. |
-| 详细讲一下这篇论文的公式（2） | Explain the equation, variables, intuition, and source location. |
-| 先简单介绍一下，重点说说它是怎么做的 | Use `quick-reading.md` and emphasize the method within the short overview. |
-
-整理笔记/全文索引: three-layer notes under notes/<paper-slug>/ or Markdown in chat if file writing unavailable.
-提取完整方法链条: arrow chain plus detailed node explanations; separate training/runtime; flowchart required.
-论文延伸/分析未解决问题/提出论文方向 follows `extension.md`. Start with the authors' limitations and future work, or give one sentence if neither is stated. Then link supported gaps to testable directions when requested.
-结合我的项目: use optional available memory; 1–3 tailored recommendations and minimum viable experiments.
-解释公式: exact formula, variables, intuition, example, role, source location; ask for source if unavailable.
-解释 Figure X: explain nodes/arrows/data/control flow and relation to text; do not invent unreadable labels.
-定位某个方法: terminology, section, PDF page, figure/table/equation, keywords.
-对比论文: align problem, assumptions, architecture, method, data, experiments, results, limitations; disclose inaccessible sources.
+| 速读这篇论文 / 帮我简单介绍一下 / 这篇论文值得精读吗 | Use `references/quick-reading.md` for a one-screen overview or brief reading recommendation. |
+| 我想详细了解这篇论文 / 精读这篇论文，请讲清方法和实验 | Use `references/deep-reading.md` for the whole paper. Give any requested section extra attention. |
+| 请讲清楚这篇论文的方法 / 只讲其中一个模块 | Explain the purpose, inputs, steps, outputs, equations, and the method's role. Use the diagram fallback in `SKILL.md` when needed. |
+| 先简单介绍一下，重点说说它怎么做的 | Keep the overview short and give the method more room within it. |
+| 整理笔记 / 全文索引 | Use `references/notes.md` for three-layer notes under `notes/<paper-slug>/`. When writing is unavailable, return them in chat. |
+| 提取完整方法链条 / 梳理训练与推理步骤 | Give a flowchart or a text arrow chain with indented branch notes. Explain each step's input, action, and output. Separate training from inference when applicable. |
+| 论文延伸 / 研究空白 / 提出论文方向 | Use `references/extension.md`. Start with the author's limitations and future work, then propose 1–2 testable directions when requested. |
+| 结合我的项目 / 个性化建议 | Use `references/personalization.md`. Recommend 1–3 options from available context or proceed with general suggestions. |
+| 解释公式（2） | Verify the printed equation, then explain its variables, intuition, role, and source location. |
+| 解释 Figure 2 / 这张图怎么看 | Explain visible nodes, arrows, data or control flow, and the relation to the paper. Flag any details that cannot be inspected. |
+| 定位奖励函数 / 原文在哪里 | Return the terminology, section, verified PDF page if available, figure or equation, and useful search words. |
+| 对比两篇论文 | Align problem, assumptions, method, data, evaluation, results, and limits. State the access level of each source. |

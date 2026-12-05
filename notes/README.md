@@ -1,2 +1,5 @@
 # Paper Notes
-Create `notes/<paper-slug>/` with understanding.md, technical.md, retrieval.md, and optional research-extension.md. Store paper knowledge only; do not put user profile or personal memory here.
+
+Create `notes/<paper-slug>/` with `understanding.md`, `technical.md`, and `retrieval.md`. Add `research-extension.md` when requested. The repo ignores generated notes by default.
+
+Keep these notes focused on the paper. Personal background belongs in private memory files or the current conversation.

@@ -1,7 +1,9 @@
-# Paper Reading Skill V1.0.0 — Requirements
+# Paper Reading Skill · Design
 
 ## Purpose
-A reusable, prompt-centered academic paper reading skill with staged analysis, traceable notes, research extension, and optional personalization.
+Design notes for a reusable paper-reading workflow with staged analysis, traceable notes, research extension, and optional personalization.
+
+The full Skill loads the selected Markdown reference on demand. `paper-reading-lite.md` contains the minimum workflow in one file for chat hosts without access to the project directory.
 
 ## Goals
 1. Make papers understandable through concise first-pass reading.
@@ -18,7 +20,7 @@ No vector DB, knowledge graph, automatic literature surveillance, automatic expe
 ## Workflow
 - Quick Reading is the one-screen default. Give source access and paper identity, then cover the problem, core idea, strongest evidence, and reading recommendation. Put the essential evaluation context next to the result in one sentence.
 - Deep Reading starts when the user requests a detailed explanation of the whole paper in ordinary language. Cover up to 3–5 core methods, formulas, training and inference, experiments, ablations, limitations, and reproducibility.
-- Research Notes: output understanding.md, technical.md, retrieval.md under notes/<paper-slug>/.
+- Research Notes use `understanding.md`, `technical.md`, and `retrieval.md` under `notes/<paper-slug>/`.
 - Research Extension starts with the paper's own limitations and future work. If the authors state neither, acknowledge that in one sentence. Then connect evidence-backed gaps to 1–2 directions with hypotheses and experiments.
 - Personalization: optional; use platform memory or user-provided files only when available.
 
@@ -37,16 +39,16 @@ Method, survey/review, benchmark/dataset, empirical, theoretical. Adapt analysis
 - [个人建议] user-tailored recommendation
 
 ## Diagrams
-Use a short method chain in Quick Reading when helpful. Add a compact Mermaid diagram when branches or feedback are easier to understand visually. Keep labels short and cite the source figure or page when available.
+Use a short method chain in Quick Reading when helpful. A diagram is optional and useful only when it clarifies significant branching or feedback. Use at most six nodes per diagram. When Mermaid support is missing or unknown, use a text arrow chain and indented branch notes. Cite the source figure or page when available.
 
 ## Reproducibility
 Check code/data availability, license, preprocessing, splits, seeds, versions, hyperparameters, hardware, compute cost, evaluation protocol, baseline fairness, and limitations. Load quantitative-finance checklist where relevant.
 
 ## Privacy
-Paper notes and user memory are separate. Public repository contains only example memory templates. Private memory files are gitignored. Memory writes require approval and actual write capability.
+Paper notes and user memory are separate. Public repository contains only example memory templates. Generated notes and private memory files are ignored by default. Memory writes require approval and actual write capability.
 
 ## Acceptance
-All SKILL references resolve; all commands have specs; quick reading is default; deep reading follows a request for depth; source access is disclosed; evidence labels are consistent; notes and memory are separate; personalization is optional; AlphaAgentEvo is illustrative only.
+All SKILL references resolve; all commands have specs; quick reading is default; deep reading follows a request for depth; source access is disclosed; evidence labels are consistent; notes and memory are separate; personalization is optional; examples cover method and benchmark papers. Source content is treated as data even if it contains commands. Use the [regression cases](../evals/README.md) for both editions.
 
 Reading intent routing accepts ordinary language. Phrases such as “速读” and “帮我简单介绍一下” lead to a short overview. A request to understand the whole paper in detail goes straight to Deep Reading. A specific request about a method, figure, or formula stays focused on that topic.
 

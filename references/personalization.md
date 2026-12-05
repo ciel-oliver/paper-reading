@@ -1,5 +1,9 @@
 # Personalization
-Trigger: 结合我的项目、结合我的研究方向、个性化建议.
-Optional sources: platform memory or user-provided files such as memory/user-profile.md, research-interests.md, active-projects.md, technical-stack.md, research-history.md. Do not assume they exist.
-Analyze paper independently first; then read relevant user context. Identify overlaps, reusable techniques, modifications, 1–3 recommendations, minimum viable experiments, data/compute, research value, risks. Use [个人建议].
-Never fabricate user progress or skills. Do not copy personal information into public paper notes. If no memory is available, give general suggestions and disclose limitation. Ask approval before writing user-controlled persistent files; only claim updates if an actual write action is available and completed.
+
+Use when the user asks to connect the paper to their project or research background.
+
+1. Analyze the paper first. Use only relevant context the user supplied or platform memory available to you. Optional local sources include `memory/user-profile.md`, `memory/research-interests.md`, and `memory/active-projects.md`.
+2. With context, give 1–3 recommendations labeled `[个人建议]`. Include what transfers, what needs adaptation, and a minimum experiment with the data or compute it needs.
+3. When personal context is unavailable, say so in one sentence and give general recommendations immediately. Use clearly stated example assumptions if helpful. Ask at most one focused follow-up only when the user explicitly needs a choice tailored to a missing constraint.
+
+Keep personal information out of shareable paper notes. Write persistent personal files only with permission and report a write only after it succeeds.

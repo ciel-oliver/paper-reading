@@ -4,7 +4,7 @@
 
 Start with what the authors explicitly acknowledge about their own method, evidence, or evaluation scope, and any future work they propose. Check the discussion, conclusion, relevant experiments, and appendix. Cite each point and state what it limits.
 
-If the authors state neither, use one sentence such as “原文没有明确说明自身的局限，也没有提出具体的后续研究方向。” If only part of the paper is accessible, scope that sentence to the material reviewed. If the authors discuss only one of the two, summarize it and briefly note the other is unspecified.
+Report limitations or future work the authors explicitly state. If you find neither, identify the sections or pages inspected and say so in one sentence. For example, “在我读到的结论（PDF p.9–10）中，未找到具体的后续研究方向。” If only part of the paper is accessible, limit the statement to that material. If the authors discuss only one of the two, summarize it and briefly note what you found about the other.
 
 ## 2. Gaps worth following up
 

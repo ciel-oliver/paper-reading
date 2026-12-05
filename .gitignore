@@ -1,9 +1,10 @@
-memory/user-profile.md
-memory/research-interests.md
-memory/active-projects.md
-memory/technical-stack.md
-memory/research-history.md
-memory/*.private.md
+/memory/*
+!/memory/README.md
+!/memory/*.example.md
+/notes/*
+!/notes/README.md
+!/notes/.gitkeep
+
 .DS_Store
 Thumbs.db
 *.tmp
