@@ -1,0 +1,14 @@
+# Method Card — {{method-name}}
+- English name:
+- Paper:
+- Problem:
+- Intuition:
+- Inputs:
+- Processing:
+- Outputs:
+- Formula:
+- Architecture role:
+- Difference from prior work:
+- Evidence location:
+- Reusability:
+- Limitations:
